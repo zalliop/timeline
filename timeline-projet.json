@@ -1,0 +1,58 @@
+{
+  "timeline": {
+    "headline": "Projet Bus Médiation – Déploiement 2025-2026",
+    "type": "default",
+    "text": "<p>Frise interactive du projet : conception, préfiguration, lancement et consolidation sur 12 mois.</p>",
+    "startDate": "2025,9,1",
+    "date": [
+      {
+        "startDate": "2025,9,1",
+        "endDate": "2025,10,15",
+        "headline": "Phase 0 — Conception",
+        "text": "<p>Durée : 2 semaines.<br>Définition du projet, planification globale, définition des besoins matériels et humains.</p>"
+      },
+      {
+        "startDate": "2026,3,1",
+        "endDate": "2026,3,31",
+        "headline": "Phase 1 — Préfiguration (Mois 1 — Mars 2026)",
+        "text": "<p>• Acquisition du véhicule (commande)<br>• Recrutement des 5 médiateurs<br>• Réunions avec les partenaires institutionnels<br>• Communication de lancement</p>"
+      },
+      {
+        "startDate": "2026,4,1",
+        "endDate": "2026,4,30",
+        "headline": "Phase 1 — Préfiguration (Mois 2 — Avril 2026)",
+        "text": "<p>• Aménagement du bus (entreprise spécialisée)<br>• Formation de l'équipe (2 semaines)<br>• Acquisition du matériel informatique<br>• Création des supports pédagogiques</p>"
+      },
+      {
+        "startDate": "2026,5,1",
+        "endDate": "2026,5,31",
+        "headline": "Phase 1 — Préfiguration (Mois 3 — Mai 2026)",
+        "text": "<p>• Finalisation de l'aménagement<br>• Tests techniques et logistiques<br>• Réunions publiques dans les 5 quartiers<br>• Signature des conventions de partenariat</p>"
+      },
+      {
+        "startDate": "2026,6,1",
+        "endDate": "2026,6,30",
+        "headline": "Phase 2 — Lancement (Mois 4 — Juin 2026)",
+        "text": "<p>• Inauguration officielle (élus et partenaires)<br>• Première tournée test (1 semaine)<br>• Ajustements opérationnels<br>• Campagne de communication locale</p>"
+      },
+      {
+        "startDate": "2026,7,1",
+        "endDate": "2026,7,31",
+        "headline": "Phase 2 — Lancement (Mois 5 — Juillet 2026)",
+        "text": "<p>• Début du service en rythme de croisière<br>• Premiers ateliers collectifs<br>• Suivi quotidien des indicateurs<br>• Réunion d'équipe hebdomadaire</p>"
+      },
+      {
+        "startDate": "2026,8,1",
+        "endDate": "2026,10,31",
+        "headline": "Phase 3 — Consolidation (Mois 6 à 8)",
+        "text": "<p>• Montée en charge progressive<br>• Développement des partenariats<br>• Ajustements horaires selon affluence<br>• Première évaluation à mi-parcours</p>"
+      },
+      {
+        "startDate": "2026,11,1",
+        "endDate": "2026,12,31",
+        "headline": "Phase 3 — Consolidation (Mois 9 à 12)",
+        "text": "<p>• Optimisation du dispositif<br>• Actions de communication ciblées<br>• Bilan de la première année<br>• Préparation de l'année 2 (demandes de subventions)</p>"
+      }
+    ]
+  }
+}
